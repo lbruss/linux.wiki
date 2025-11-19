@@ -136,3 +136,32 @@ git commit -m "SENAC Tatuapé"
 git push
 
 ```
+
+---
+
+# Atualizar ou baixar drivers
+
+**No terminal**
+
+```
+sudo uname -a
+```
+
+"6.14.0-35-generic" este é o que importante, saber a versão e se é genérico
+se aparecer, no mesmo terminal:
+
+```
+sudo apt update
+```
+apos isso, digite:
+
+```
+sudo apt install linux-oem-
+```
+
+de TAB ate aparecer as versões e procure a mais atualizada e de enter:
+
+```
+sudo apt install linux-oem-24.04d
+```
+
