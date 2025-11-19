@@ -139,29 +139,95 @@ git push
 
 ---
 
-# Atualizar ou baixar drivers
+## Atualizar ou Baixar Drivers (Kernel OEM) no Ubuntu
 
-**No terminal**
+Este passo a passo mostra como verificar sua versão atual do kernel, atualizar o sistema e instalar uma versão **OEM** do kernel para melhorar compatibilidade de drivers.
+
+---
+
+## 1. Verificar a versão atual do kernel
+
+No terminal, execute:
 
 ```
 sudo uname -a
 ```
 
-"6.14.0-35-generic" este é o que importante, saber a versão e se é genérico
-se aparecer, no mesmo terminal:
+Exemplo de saída:
+
+```
+6.14.0-35-generic
+```
+
+O ponto importante é identificar:
+
+- A **versão** do kernel.
+
+- Se ele está marcado como generic.
+
+---
+
+## Atualizar os repositórios
+
+Ainda no terminal:
 
 ```
 sudo apt update
 ```
-apos isso, digite:
+
+---
+
+## Procurar versões disponíveis do Kernel OEM
+
+Digite o início do comando e pressione TAB para listar todas as opções:
 
 ```
 sudo apt install linux-oem-
 ```
 
-de TAB ate aparecer as versões e procure a mais atualizada e de enter:
+O sistema exibirá versões como:
+
+- linux-oem-24.04a
+
+- linux-oem-24.04b
+
+- linux-oem-24.04d (exemplo mais atual)
+
+Escolha a mais recente e instale:
 
 ```
 sudo apt install linux-oem-24.04d
 ```
 
+## Reiniciar o sistema
+
+Após a instalação:
+
+```
+sudo apt reboot
+```
+
+---
+
+## Confirmar a instalação do novo kernel
+
+Depois que o sistema reiniciar, verifique novamente:
+
+```
+sudo uname -a
+```
+
+A nova saída deve mostrar algo como:
+
+```
+6.17.0-1005-oem
+```
+
+Se aparecer oem no final e a versão estiver atualizada, está tudo correto.
+
+## Observação
+
+- A versão OEM costuma oferecer:
+- Melhor suporte a hardware recente.
+- Drivers otimizados.
+- Correções específicas fornecidas pelos fabricantes.
