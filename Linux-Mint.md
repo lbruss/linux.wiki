@@ -98,10 +98,15 @@ poweroff                          # desliga o sistema
 
 ### 7. Integração Git, VSCode e GitHub
 
-##Instalação dos Programas
+## Instalação dos Programas (Linux Mint, Ubuntu, Winux)
 
-```bash
+```
 sudo apt install git vim python3 pip notepadqq
+```
+## Instalação dos Programas (Manjaro)
+
+```
+sudo pacman -S git vim python python-pip notepadqq
 ```
 
 ## Comandos Git Essenciais - 1
