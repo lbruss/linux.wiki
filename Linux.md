@@ -112,12 +112,19 @@ sudo pacman -S git vim python python-pip notepadqq
 ## Comandos Git Essenciais - 1
 
 ```
-git config --global user.name "coloque o seu nome"
-git config --global user.email "o seu email, só que sem as aspas(recomendado que coloque o mesmo email que usas no GitHUb)"
+git config --global user.name "coloque o seu nome com aspas"
+```
+```
+git config --global user.email "o seu email, sem aspas(recomendo que coloque o mesmo email que usas no GitHUb)"
+```
+```
 git config --global core.editor vim
+```
+```
 git config --global merge.tool vimdiff
+```
+```
 git config --global color.ui true
-
 ```
 
 ## Comandos Git Essenciais - 2
