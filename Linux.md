@@ -146,7 +146,7 @@ Este passo a passo mostra como verificar sua versão atual do kernel, atualizar 
 
 ---
 
-## 1. Verificar a versão atual do kernel
+## Verificar a versão atual do kernel
 
 No terminal, execute:
 
