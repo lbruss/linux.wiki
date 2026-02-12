@@ -85,7 +85,7 @@ sudo reboot                       # reinicia o sistema
 poweroff                          # desliga o sistema
 ```
 
-### 6. Integração Git, VSCode e GitHub
+## 6. Integração Git, VSCode e GitHub
 
 ## Instalação dos Programas (Linux Mint, Ubuntu, Winux)
 
