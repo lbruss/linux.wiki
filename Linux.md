@@ -1,14 +1,3 @@
-## 1. Acesso e Materiais Principais
-
-### Autenticação no GitHub
-- Faça login com sua conta **GitHub** no **Windows (Desktop SENAC)** e também no **Linux Mint**.
-
-### Material das Aulas de GNU/Linux Desktop
-[Repositório GitHub - vaamonde/dell-linuxmint](https://github.com/vaamonde/dell-linuxmint)
-
-### Material da Rede SENAC-TAT
- `T:\Publica\!!!!!!!RobsonVaamonde\LinuxMint`
-
 ### Materiais Extras de Estudo
 -  [Guia Foca](https://guiafoca.org/)
 -  [SS64](https://ss64.com/)
@@ -18,7 +7,7 @@
 
 ---
 
-##  2. Instalação e Configuração do Linux Mint
+##  1. Instalação e Configuração do Linux Mint
 
 ### Etapas Iniciais
 1. **Copiar a ISO do Linux Mint 22.2** para o computador.  
@@ -30,7 +19,7 @@
 
 ---
 
-## 3. Conhecendo as Distribuições Linux
+## 2. Conhecendo as Distribuições Linux
 
 | Família | Exemplo | Gerenciador de Pacotes | Extensão |
 |:---------|:----------|:--------------------------|:-----------|
@@ -43,7 +32,7 @@
 
 ---
 
-## 4. Instalação de Softwares no Linux Mint
+## 3. Instalação de Softwares no Linux Mint
 
 ### Navegadores Recomendados
 - **Firefox (padrão):** [firefox.com/pt-BR](https://www.firefox.com/pt-BR/)  
@@ -64,7 +53,7 @@
 
 ---
 
-## 5. Terminal Linux (Bash/Shell)
+## 4. Terminal Linux (Bash/Shell)
 
 ### Teclas de Atalho
 | Atalho | Função |
@@ -80,7 +69,7 @@
 
 ---
 
-## 6. Atualização e Limpeza do Sistema via Terminal
+## 5. Atualização e Limpeza do Sistema via Terminal
 
 ### Principais Comandos
 ```bash
@@ -96,7 +85,7 @@ sudo reboot                       # reinicia o sistema
 poweroff                          # desliga o sistema
 ```
 
-### 7. Integração Git, VSCode e GitHub
+### 6. Integração Git, VSCode e GitHub
 
 ## Instalação dos Programas (Linux Mint, Ubuntu, Winux)
 
